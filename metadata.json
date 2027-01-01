@@ -1,0 +1,6 @@
+{
+  "name": "CYF FX — Forex Trading Masterclass",
+  "description": "Institutional forex trading education academy featuring structured masterclass modules, student learning dashboard, progress tracking, and complete administrator CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
